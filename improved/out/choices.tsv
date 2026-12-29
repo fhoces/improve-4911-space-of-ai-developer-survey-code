@@ -1,0 +1,9 @@
+switch	default	alternatives	place in the paper	why the default
+C1 item_column	the productivity statement on the 5-point agreement scale (column named in settings)	the real export's column header	page 4 (the 90 percent); the statement is named under Figure 4 (page 7) and Figure 5 (page 8)	the only productivity item the paper names on an agreement scale; the paper does not tie the 90 percent to it in words
+C2 agree_codes	Agree or Strongly agree (codes 4 and 5 of 5)	top box only; top three	page 5, "agree or strongly agree" for Figure 2; Figure 5, "% agree"	the paper's own usage; Figure 2's segments give the text's percents under this reading for four of five items, within rounding; for the fifth the printed numbers do not agree
+C3 base	answered Yes to the regular-use question AND answered the item	anyone who answered the item; all rows	page 4 caption, "devs who regularly use AI"; question of Figure 1, page 3	the caption names the group; a share "that said" counts answers, so blanks leave the base
+C4 pooling	Microsoft and outside developers pooled	Microsoft only; outside only	page 2, "Survey Participants"	no split is printed for this number and the outside developers are part of "the study participants"
+C5 weights	none	a target share per sample	nowhere in the paper	no weight or adjustment is named
+C6 rows	every submitted row; a repeated ID stops the run	none	page 2 (530 responses), pages 2 to 3 (anonymous)	Forms keeps submitted answers only; no key exists to remove repeats
+C7 rounding	two decimals in out/	none	page 4 prints whole percent	a holder rounds for the match rule
+C8 side item	the "would be sad" item, with C2 to C6	the real export's column header	page 4 (the 80 percent)	same figure, same construction

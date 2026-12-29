@@ -1,0 +1,13 @@
+caught	(a) base = all rows, non-users kept	14 checks fail
+caught	(b) neutral counted as agreement	8 checks fail
+caught	(c) top box only	8 checks fail
+caught	(d) scale labels mapped in reverse	8 checks fail
+caught	(e) Microsoft file only	6 checks fail
+caught	(g) mean of the two samples' shares	4 checks fail
+caught	(h) outside sample weighted to half the total	4 checks fail
+caught	(k) base = anyone with an answer (yes not required)	10 checks fail
+caught	(f) blanks on the item kept in the base as non-agreement	12 checks fail
+caught	(i) agreement counted outside the base (no-users who answered)	6 checks fail
+caught	(j) labels not stripped of spaces	run stopped: STOP: answer 'Agree ' of Q_ai_more_productive is not on the scale in settings
+caught	(l) anything but No counted as a regular user (blank kept)	11 checks fail
+# 12 of 12 planted errors caught (seed 1)

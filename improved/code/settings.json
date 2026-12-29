@@ -1,0 +1,31 @@
+{
+  "_note": "Every open choice of the paper is a switch here. Column names are our own short headers used in the made-up exports; a holder of the real export puts the real column headers here. The defaults were frozen before any run.",
+  "exports": [
+    {"file": "export_microsoft.xlsx", "sample": "Microsoft"},
+    {"file": "export_external.xlsx", "sample": "external"}
+  ],
+  "id_column": "ID",
+  "regular_use_column": "Q_regular_use",
+  "regular_use_yes": ["Yes"],
+  "item_column": "Q_ai_more_productive",
+  "side_item_column": "Q_sad_without_ai",
+  "scale": {
+    "Strongly disagree": 1,
+    "Disagree": 2,
+    "Neither agree nor disagree": 3,
+    "Agree": 4,
+    "Strongly agree": 5
+  },
+  "agree_codes": [4, 5],
+  "base": "yes_and_answered",
+  "pooling": "pooled",
+  "weights": "none",
+  "_places": {
+    "item_column": "C1: productivity statement on a 5-point scale, named under Figure 4 (page 7) and Figure 5 (page 8); the 90 percent is on page 4",
+    "agree_codes": "C2: page 5, 'agree or strongly agree' (Figure 2); Figure 5, '% agree'",
+    "base": "C3: page 4 caption (developers who use AI regularly); question of Figure 1, page 3. Options: yes_and_answered, answered, all_rows",
+    "pooling": "C4: page 2, 'Survey Participants'; no split printed. Options: pooled, Microsoft, external, mean_of_samples",
+    "weights": "C5: no weight named in the paper. Options: none, or an object {sample: target share of the total}",
+    "side_item_column": "C8: page 4, the 80 percent number (would be sad without AI)"
+  }
+}

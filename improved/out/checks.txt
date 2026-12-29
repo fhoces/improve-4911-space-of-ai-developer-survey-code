@@ -1,0 +1,74 @@
+# Made-up exports only: the numbers below mean nothing about the study.
+passed	seed 1 (xlsx): rows	ours=530	true=530
+passed	seed 1 (xlsx): rows Microsoft	ours=426	true=426
+passed	seed 1 (xlsx): rows external	ours=104	true=104
+passed	seed 1 (xlsx): answered yes to regular use	ours=407	true=407
+passed	seed 1 (xlsx): MAIN base	ours=389	true=389
+passed	seed 1 (xlsx): MAIN agree count	ours=305	true=305
+passed	seed 1 (xlsx): MAIN share	ours=78.40616966580977	true=78.40616966580977
+passed	seed 1 (xlsx): MAIN Microsoft base	ours=315	true=315
+passed	seed 1 (xlsx): MAIN Microsoft share	ours=80.63492063492063	true=80.63492063492063
+passed	seed 1 (xlsx): MAIN external base	ours=74	true=74
+passed	seed 1 (xlsx): MAIN external share	ours=68.91891891891892	true=68.91891891891892
+passed	seed 1 (xlsx): side base	ours=380	true=380
+passed	seed 1 (xlsx): side agree count	ours=274	true=274
+passed	seed 1 (xlsx): side share	ours=72.10526315789474	true=72.10526315789474
+passed	seed 1 (xlsx): side Microsoft base	ours=309	true=309
+passed	seed 1 (xlsx): side Microsoft share	ours=74.11003236245955	true=74.11003236245955
+passed	seed 1 (xlsx): side external base	ours=71	true=71
+passed	seed 1 (xlsx): side external share	ours=63.38028169014085	true=63.38028169014085
+passed	seed 2 (xlsx): rows	ours=530	true=530
+passed	seed 2 (xlsx): rows Microsoft	ours=423	true=423
+passed	seed 2 (xlsx): rows external	ours=107	true=107
+passed	seed 2 (xlsx): answered yes to regular use	ours=399	true=399
+passed	seed 2 (xlsx): MAIN base	ours=385	true=385
+passed	seed 2 (xlsx): MAIN agree count	ours=313	true=313
+passed	seed 2 (xlsx): MAIN share	ours=81.2987012987013	true=81.2987012987013
+passed	seed 2 (xlsx): MAIN Microsoft base	ours=311	true=311
+passed	seed 2 (xlsx): MAIN Microsoft share	ours=82.63665594855306	true=82.63665594855306
+passed	seed 2 (xlsx): MAIN external base	ours=74	true=74
+passed	seed 2 (xlsx): MAIN external share	ours=75.67567567567568	true=75.67567567567568
+passed	seed 2 (xlsx): side base	ours=375	true=375
+passed	seed 2 (xlsx): side agree count	ours=289	true=289
+passed	seed 2 (xlsx): side share	ours=77.06666666666666	true=77.06666666666666
+passed	seed 2 (xlsx): side Microsoft base	ours=305	true=305
+passed	seed 2 (xlsx): side Microsoft share	ours=80.32786885245902	true=80.32786885245902
+passed	seed 2 (xlsx): side external base	ours=70	true=70
+passed	seed 2 (xlsx): side external share	ours=62.857142857142854	true=62.857142857142854
+passed	seed 3 (csv): rows	ours=530	true=530
+passed	seed 3 (csv): rows Microsoft	ours=429	true=429
+passed	seed 3 (csv): rows external	ours=101	true=101
+passed	seed 3 (csv): answered yes to regular use	ours=378	true=378
+passed	seed 3 (csv): MAIN base	ours=359	true=359
+passed	seed 3 (csv): MAIN agree count	ours=289	true=289
+passed	seed 3 (csv): MAIN share	ours=80.50139275766017	true=80.50139275766017
+passed	seed 3 (csv): MAIN Microsoft base	ours=296	true=296
+passed	seed 3 (csv): MAIN Microsoft share	ours=82.77027027027027	true=82.77027027027027
+passed	seed 3 (csv): MAIN external base	ours=63	true=63
+passed	seed 3 (csv): MAIN external share	ours=69.84126984126983	true=69.84126984126983
+passed	seed 3 (csv): side base	ours=364	true=364
+passed	seed 3 (csv): side agree count	ours=280	true=280
+passed	seed 3 (csv): side share	ours=76.92307692307692	true=76.92307692307692
+passed	seed 3 (csv): side Microsoft base	ours=305	true=305
+passed	seed 3 (csv): side Microsoft share	ours=79.67213114754098	true=79.67213114754098
+passed	seed 3 (csv): side external base	ours=59	true=59
+passed	seed 3 (csv): side external share	ours=62.71186440677966	true=62.71186440677966
+passed	seed 4 (xlsx): rows	ours=530	true=530
+passed	seed 4 (xlsx): rows Microsoft	ours=429	true=429
+passed	seed 4 (xlsx): rows external	ours=101	true=101
+passed	seed 4 (xlsx): answered yes to regular use	ours=401	true=401
+passed	seed 4 (xlsx): MAIN base	ours=387	true=387
+passed	seed 4 (xlsx): MAIN agree count	ours=319	true=319
+passed	seed 4 (xlsx): MAIN share	ours=82.42894056847545	true=82.42894056847545
+passed	seed 4 (xlsx): MAIN Microsoft base	ours=313	true=313
+passed	seed 4 (xlsx): MAIN Microsoft share	ours=82.74760383386581	true=82.74760383386581
+passed	seed 4 (xlsx): MAIN external base	ours=74	true=74
+passed	seed 4 (xlsx): MAIN external share	ours=81.08108108108108	true=81.08108108108108
+passed	seed 4 (xlsx): side base	ours=381	true=381
+passed	seed 4 (xlsx): side agree count	ours=274	true=274
+passed	seed 4 (xlsx): side share	ours=71.91601049868767	true=71.91601049868767
+passed	seed 4 (xlsx): side Microsoft base	ours=309	true=309
+passed	seed 4 (xlsx): side Microsoft share	ours=74.11003236245955	true=74.11003236245955
+passed	seed 4 (xlsx): side external base	ours=72	true=72
+passed	seed 4 (xlsx): side external share	ours=62.5	true=62.5
+# 72 of 72 checks passed

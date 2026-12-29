@@ -1,0 +1,4 @@
+file	public_address	date	sha256
+paper, arXiv 2508.00178 version 1 (census copy, not in the repository; used only for test/printed_figure2.tsv, typed from Figure 2 and the text of page 5)	https://arxiv.org/abs/2508.00178	2026-12-24	3a663cb7655d1ae24ef41057b4b2aa0fc4bae273311f3c12d393254989ed6284
+survey export(s), Microsoft Forms, August 2024, 530 answers	not public; held by the authors (Microsoft)		
+made-up exports	made by test/make_fake.py at run time; not inputs of the study		

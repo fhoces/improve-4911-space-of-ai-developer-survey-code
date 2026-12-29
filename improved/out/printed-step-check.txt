@@ -1,0 +1,10 @@
+Step check on printed values (test only; it checks the reading of choice C2, not our number).
+Figure 2, page 5: segments as printed; text of page 5: the 'agree or strongly agree' percents.
+dimension	text	top two (C2)	top box	top three	gap top two
+S	62	63	18	98	+1
+P	71	73	22	100	+2
+A	88	88	27	100	+0
+C	48	48	19	96	+0
+E	82	82	24	98	+0
+largest gap: top two 2, top box 61, top three 48
+passed: the paper's 'agree' reads as Agree plus Strongly agree, the closest reading by far (four of five within rounding of the printed segments; for P the printed numbers do not agree)
