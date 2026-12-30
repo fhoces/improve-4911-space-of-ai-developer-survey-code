@@ -5,8 +5,8 @@
 | Study | The SPACE of AI: Real-World Lessons on AI's Impact on Developers |
 | Authors | Houck, Lowdermilk, Beyer, Clarke and Hanrahan, 2025 |
 | Version used | arXiv 2508.00178, version 1 (31 July 2025), https://arxiv.org/abs/2508.00178 |
-| Census score before | 3 of 7: method described: a survey stated as the one step, with the answers that count as agreement, the number of people behind the share and any weighting unprinted; survey answers not published |
-| Census score after | 4 of 7: code of ours, written from the paper, runs from a survey export to the main share; mark "our code, never run on the authors' data" |
+| Census score before | 2 of 6: method described: a survey stated as the one step, with the answers that count as agreement, the number of people behind the share and any weighting unprinted; survey answers not published |
+| Census score after | 3 of 6: code of ours, written from the paper, runs from a survey export to the main share; mark "our code, never run on the authors' data" |
 | Date | 29 December 2026 |
 | Done by | Claude Opus 5.5, under the census project's improvement protocol |
 | Cost | 4.02 dollars at API list prices: 1.79 for the searches, the code and its checks and 2.23 for the second check and this repository |
